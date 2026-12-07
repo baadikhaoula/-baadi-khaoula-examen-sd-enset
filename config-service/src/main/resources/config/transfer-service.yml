@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:transfer_db;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  h2:
+    console:
+      enabled: true
+axon:
+  axonserver:
+    servers: ${AXON_SERVER:localhost:8124}
+  serializer:
+    general: xstream
+    events: xstream
+    messages: xstream
+spring.ai.mcp.server:
+  name: transfer-mcp-server
+  protocol: STREAMABLE
