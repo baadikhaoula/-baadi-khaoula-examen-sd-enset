@@ -5,8 +5,7 @@ import jakarta.persistence.EnumType;
 import jakarta.persistence.Enumerated;
 import jakarta.persistence.Id;
 import lombok.*;
-import ma.enset.bank.beneficiary.enums.PersonType;
-
+import ma.khaoulabaadi.beneficiaryservice.enums.PersonType;
 @Entity
 @Getter
 @Setter

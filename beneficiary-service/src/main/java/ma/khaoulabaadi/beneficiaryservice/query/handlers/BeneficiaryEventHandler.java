@@ -1,9 +1,10 @@
 package ma.khaoulabaadi.beneficiaryservice.query.handlers;
 
 import lombok.extern.slf4j.Slf4j;
-import ma.enset.bank.beneficiary.events.BeneficiaryCreatedEvent;
-import ma.enset.bank.beneficiary.query.entities.Beneficiary;
-import ma.enset.bank.beneficiary.query.repositories.BeneficiaryRepository;
+import ma.khaoulabaadi.beneficiaryservice.enums.PersonType;  //
+import ma.khaoulabaadi.beneficiaryservice.events.BeneficiaryCreatedEvent;
+import ma.khaoulabaadi.beneficiaryservice.query.entities.Beneficiary;
+import ma.khaoulabaadi.beneficiaryservice.query.repositories.BeneficiaryRepository;
 import org.axonframework.eventhandling.EventHandler;
 import org.springframework.stereotype.Component;
 

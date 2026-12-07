@@ -1,7 +1,7 @@
 package ma.khaoulabaadi.beneficiaryservice.commands.controllers;
 
-import ma.enset.bank.beneficiary.commands.commands.CreateBeneficiaryCommand;
-import ma.enset.bank.beneficiary.commands.dtos.CreateBeneficiaryRequestDTO;
+import ma.khaoulabaadi.beneficiaryservice.commands.commands.CreateBeneficiaryCommand;
+import ma.khaoulabaadi.beneficiaryservice.commands.dtos.CreateBeneficiaryRequestDTO;
 import org.axonframework.commandhandling.gateway.CommandGateway;
 import org.axonframework.eventsourcing.eventstore.EventStore;
 import org.springframework.web.bind.annotation.GetMapping;

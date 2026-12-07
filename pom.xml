@@ -5,11 +5,10 @@
          https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <!-- ✅ ÉLÉMENT 1 : Parent Spring Boot (INDISPENSABLE) -->
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>3.3.4</version>
+    <version>3.4.0</version>  <!-- ✅ Au lieu de 3.3.4 -->
     <relativePath/>
   </parent>
 
@@ -22,12 +21,6 @@
 
   <modules>
     <module>beneficiary-service</module>
-    <!-- Décommentez les autres modules quand vous les créerez -->
-    <!-- <module>discovery-service</module> -->
-    <!-- <module>config-service</module> -->
-    <!-- <module>gateway-service</module> -->
-    <!-- <module>transfer-service</module> -->
-    <!-- <module>chatbot-service</module> -->
   </modules>
 
   <properties>
@@ -37,9 +30,9 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <spring-cloud.version>2023.0.3</spring-cloud.version>
     <axon.version>4.10.0</axon.version>
+    <spring-ai.version>1.0.0</spring-ai.version>
   </properties>
 
-  <!-- ✅ ÉLÉMENT 2 : Gestion des versions Spring Cloud (INDISPENSABLE) -->
   <dependencyManagement>
     <dependencies>
       <dependency>
@@ -49,10 +42,17 @@
         <type>pom</type>
         <scope>import</scope>
       </dependency>
+      <!-- ✅ BOM Spring AI -->
+      <dependency>
+        <groupId>org.springframework.ai</groupId>
+        <artifactId>spring-ai-bom</artifactId>
+        <version>${spring-ai.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
     </dependencies>
   </dependencyManagement>
 
-  <!-- ✅ Dépendances communes à tous les modules -->
   <dependencies>
     <dependency>
       <groupId>org.projectlombok</groupId>
@@ -78,4 +78,15 @@
       </plugin>
     </plugins>
   </build>
+
+  <repositories>
+    <repository>
+      <id>spring-milestones</id>
+      <name>Spring Milestones</name>
+      <url>https://repo.spring.io/milestone</url>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </repository>
+  </repositories>
 </project>

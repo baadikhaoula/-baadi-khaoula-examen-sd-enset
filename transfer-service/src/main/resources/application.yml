@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: transfer-service
+  config:
+    import: "optional:configserver:${CONFIG_URL:http://localhost:8888}"
+server:
+  port: 8082

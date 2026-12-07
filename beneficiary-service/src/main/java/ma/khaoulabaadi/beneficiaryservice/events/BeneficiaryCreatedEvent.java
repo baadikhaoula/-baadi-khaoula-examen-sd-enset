@@ -4,8 +4,7 @@ import lombok.AllArgsConstructor;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
-import ma.enset.bank.beneficiary.enums.PersonType;
-
+import ma.khaoulabaadi.beneficiaryservice.enums.PersonType;
 @Getter
 @AllArgsConstructor
 @NoArgsConstructor

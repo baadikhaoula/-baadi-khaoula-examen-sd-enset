@@ -1,8 +1,8 @@
 package ma.khaoulabaadi.beneficiaryservice.query.controllers;
 
-import ma.enset.bank.beneficiary.query.entities.Beneficiary;
-import ma.enset.bank.beneficiary.query.queries.GetAllBeneficiariesQuery;
-import ma.enset.bank.beneficiary.query.queries.GetBeneficiaryByIdQuery;
+import ma.khaoulabaadi.beneficiaryservice.query.entities.Beneficiary;
+import ma.khaoulabaadi.beneficiaryservice.query.queries.GetAllBeneficiariesQuery;
+import ma.khaoulabaadi.beneficiaryservice.query.queries.GetBeneficiaryByIdQuery;
 import org.axonframework.messaging.responsetypes.ResponseTypes;
 import org.axonframework.queryhandling.QueryGateway;
 import org.springframework.web.bind.annotation.GetMapping;
